@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" role="img" aria-labelledby="title desc">
+<title id="title">From request to decision</title>
+<desc id="desc">An employee submits a Power Apps form. Power Automate routes the request for approval and records the decision in SharePoint Online.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#24193f"/><stop offset=".51" stop-color="#102342"/><stop offset="1" stop-color="#09383f"/></linearGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.25" fill="#d5eaff" opacity=".14"/></pattern>
+</defs>
+<rect width="960" height="224" rx="22" fill="url(#bg)"/><rect width="960" height="224" rx="22" fill="url(#grid)"/>
+<g transform="translate(160 75)" fill="none" stroke="#a9d6f6" stroke-width="3" stroke-linecap="round"><path d="M65 0H252M242 -10L252 0L242 10"/><circle cx="160" r="6" fill="#112443"/></g>
+<g transform="translate(480 75)" fill="none" stroke="#a9d6f6" stroke-width="3" stroke-linecap="round"><path d="M65 0H252M242 -10L252 0L242 10"/><circle cx="160" r="6" fill="#112443"/></g>
+<g transform="translate(160 75)">
+<circle r="55" fill="#e3a6fc" opacity=".08"/><circle r="47" fill="#101b32" stroke="#e3a6fc" stroke-width="2"/>
+<g fill="none" stroke="#e3a6fc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="-24" y="-31" width="48" height="62" rx="7"/><path d="M-12-16H12M-12-4H5M-12 9H12V18H-12Z"/></g>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><text y="88" font-size="26" font-weight="bold" fill="#ffffff">Power Apps</text><text y="119" font-size="21" fill="#e3a6fc">Submit a request</text></g></g>
+<g transform="translate(480 75)">
+<circle r="55" fill="#89c5ff" opacity=".08"/><circle r="47" fill="#101b32" stroke="#89c5ff" stroke-width="2"/>
+<g fill="none" stroke="#89c5ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-22-17H0Q12-17 12-5V13M3 5L12 14L21 5"/><circle cx="-24" cy="-17" r="8"/><rect x="-3" y="15" width="30" height="15" rx="4"/></g>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><text y="88" font-size="26" font-weight="bold" fill="#ffffff">Power Automate</text><text y="119" font-size="21" fill="#89c5ff">Route for approval</text></g></g>
+<g transform="translate(800 75)">
+<circle r="55" fill="#65e6ce" opacity=".08"/><circle r="47" fill="#101b32" stroke="#65e6ce" stroke-width="2"/>
+<g fill="none" stroke="#65e6ce" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="-30" y="-25" width="60" height="50" rx="6"/><path d="M-30-12H30M-20 3L-15 8L-6-2M2 4H18M-19 16H18"/></g>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><text y="88" font-size="26" font-weight="bold" fill="#ffffff">SharePoint Online</text><text y="119" font-size="21" fill="#65e6ce">Record the decision</text></g></g>
+</svg>
