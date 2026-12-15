@@ -1,6 +1,6 @@
-# Hi, I'm Mounika 👋
+# Hi, I'm Mounika Pullagora 👋
 
-**Microsoft Power Platform & SharePoint Online Developer**
+**Microsoft Power Platform & SharePoint Online Developer** · [@pullagoramouika](https://github.com/pullagoramouika)
 
 I have **9.5 years of experience** in software development. I build business applications with Power Apps, automate repetitive tasks with Power Automate, and use SharePoint Online to help teams organise and share information.
 
