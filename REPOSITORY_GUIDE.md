@@ -8,6 +8,14 @@
 
 This repository holds my [profile README](./README.md). The example below shows how I’d design a training approval process. You can follow it in your browser without installing anything.
 
+## Build a training request system from scratch
+
+Follow three beginner workshops in order. Each includes a guided build and practice checks. Use a Microsoft 365 practice environment with access to the relevant tools.
+
+1. **[SharePoint Online](https://github.com/pullagoramouika/sharepoint-online-for-beginners)** — Create a list, add sample records and filter a review queue.
+2. **[Power Apps](https://github.com/pullagoramouika/power-apps-for-beginners)** — Build a canvas app with a request form and status gallery.
+3. **[Power Automate](https://github.com/pullagoramouika/power-automate-for-beginners)** — Route approvals, record decisions and test email notifications.
+
 ## How the tools work together
 
 An employee wants to attend a two-day course. Their manager needs the dates and cost to decide. The employee needs to know whether they can book a place.
