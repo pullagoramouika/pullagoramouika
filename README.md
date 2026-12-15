@@ -4,7 +4,7 @@
 
 I have **9.5 years of experience** in software development. I build business applications with Power Apps, automate repetitive tasks with Power Automate, and use SharePoint Online to help teams organise and share information.
 
-## Professional experience
+[Read the repository guide and walk through a sample approval process](https://github.com/pullagoramouika/pullagoramouika/blob/main/REPOSITORY_GUIDE.md)\n\n## Professional experience
 
 | Technology | Experience |
 | --- | ---: |
