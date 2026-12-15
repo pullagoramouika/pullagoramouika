@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Mounika 👋
 
-<!--
-**Mounika2001/Mounika2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Microsoft Power Platform & SharePoint Online Developer**
 
-Here are some ideas to get you started:
+I have **9.5 years of experience** in software development. I build business applications with Power Apps, automate repetitive tasks with Power Automate, and use SharePoint Online to help teams organise and share information.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Professional experience
+
+| Technology | Experience |
+| --- | ---: |
+| Microsoft Power Platform (Power Apps and Power Automate) | 5.5 years |
+| SharePoint Online | 4 years |
+
+## How I approach business workflows
+
+I start with the people using the process. What information do they need to provide? Who needs to act next? How can everyone check progress without sending another email?
+
+For a typical approval process, I’d use these tools together.
+
+- **Power Apps** gives employees a form to submit requests and check their status.
+- **Power Automate** routes each request to the right reviewer and sends the decision back to the employee.
+- **SharePoint Online** keeps requests, supporting documents and decisions together so the team can find them later.
