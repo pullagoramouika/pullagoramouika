@@ -10,11 +10,12 @@ This repository holds my [profile README](./README.md). The example below shows 
 
 ## Build a training request system from scratch
 
-Follow three beginner-to-expert courses in order. Across 36 lessons, you’ll build one connected system, practise interview questions and complete three assessed projects. Use a Microsoft 365 practice environment with access to the relevant tools.
+Explore four courses with 48 lessons, interview practice and four assessed projects. Start with the SharePoint workflow or go directly to Dataverse to build a relational version in a separate practice environment.
 
 1. **[SharePoint Online](https://github.com/pullagoramouika/sharepoint-online-for-beginners)** — Build a training portal with indexed views, version history and restricted reviewer access.
 2. **[Power Apps](https://github.com/pullagoramouika/power-apps-for-beginners)** — Build a responsive canvas app, test delegation and handle failed saves.
 3. **[Power Automate](https://github.com/pullagoramouika/power-automate-for-beginners)** — Automate approvals, prevent duplicate processing and recover stalled requests.
+4. **[Microsoft Dataverse](https://github.com/pullagoramouika/dataverse-for-beginners)** — Build a model-driven training app with related tables, role-based access and private reviewer decisions.
 
 ## How the tools work together
 
