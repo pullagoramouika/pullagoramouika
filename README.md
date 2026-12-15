@@ -18,11 +18,11 @@ I build apps that help people submit requests, automate approvals and see where 
 
 ### Build a training request system from scratch
 
-Follow three beginner workshops in order. Each includes a guided build and practice checks. Use a Microsoft 365 practice environment with access to the relevant tools.
+Follow three beginner-to-expert courses in order. Across 36 lessons, you’ll build one connected system, practise interview questions and complete three assessed projects. Use a Microsoft 365 practice environment with access to the relevant tools.
 
-1. **[SharePoint Online](https://github.com/pullagoramouika/sharepoint-online-for-beginners)** — Create a list, add sample records and filter a review queue.
-2. **[Power Apps](https://github.com/pullagoramouika/power-apps-for-beginners)** — Build a canvas app with a request form and status gallery.
-3. **[Power Automate](https://github.com/pullagoramouika/power-automate-for-beginners)** — Route approvals, record decisions and test email notifications.
+1. **[SharePoint Online](https://github.com/pullagoramouika/sharepoint-online-for-beginners)** — Build a training portal with indexed views, version history and restricted reviewer access.
+2. **[Power Apps](https://github.com/pullagoramouika/power-apps-for-beginners)** — Build a responsive canvas app, test delegation and handle failed saves.
+3. **[Power Automate](https://github.com/pullagoramouika/power-automate-for-beginners)** — Automate approvals, prevent duplicate processing and recover stalled requests.
 
 ### [From training request to manager approval](https://github.com/pullagoramouika/pullagoramouika/blob/main/REPOSITORY_GUIDE.md#how-the-tools-work-together)
 
