@@ -14,6 +14,18 @@ I build apps that help people submit requests, automate approvals and see where 
 
 </div>
 
+## Flagship projects
+
+[Follow the five-project learning path](https://github.com/pullagoramouika/pullagoramouika/blob/main/PROJECTS.md) or jump into a guide below. Each repository includes a runnable Python example, synthetic test cases and a Microsoft sandbox lab.
+
+| Project | Microsoft lab | Start here |
+|---|---|---|
+| 1. [Enterprise expense management](https://github.com/pullagoramouika/enterprise-expense-management) | Power Apps and Dataverse | [Step-by-step guide](https://github.com/pullagoramouika/enterprise-expense-management/blob/main/LEARNING.md) |
+| 2. [Employee onboarding automation](https://github.com/pullagoramouika/employee-onboarding-automation) | SharePoint and Power Automate | [Step-by-step guide](https://github.com/pullagoramouika/employee-onboarding-automation/blob/main/LEARNING.md) |
+| 3. [AI invoice processing](https://github.com/pullagoramouika/ai-invoice-processing) | AI Builder and invoice review | [Step-by-step guide](https://github.com/pullagoramouika/ai-invoice-processing/blob/main/LEARNING.md) |
+| 4. [Power Platform ALM](https://github.com/pullagoramouika/power-platform-alm) | Managed solutions and deployment | [Step-by-step guide](https://github.com/pullagoramouika/power-platform-alm/blob/main/LEARNING.md) |
+| 5. [Copilot Studio AI agents](https://github.com/pullagoramouika/copilot-studio-ai-agents) | Copilot Studio topics | [Step-by-step guide](https://github.com/pullagoramouika/copilot-studio-ai-agents/blob/main/LEARNING.md) |
+
 ## Start here
 
 ### Build a training request system from scratch
