@@ -16,6 +16,14 @@ I build apps that help people submit requests, automate approvals and see where 
 
 ## Start here
 
+### Build a training request system from scratch
+
+Follow three beginner workshops in order. Each includes a guided build and practice checks. Use a Microsoft 365 practice environment with access to the relevant tools.
+
+1. **[SharePoint Online](https://github.com/pullagoramouika/sharepoint-online-for-beginners)** — Create a list, add sample records and filter a review queue.
+2. **[Power Apps](https://github.com/pullagoramouika/power-apps-for-beginners)** — Build a canvas app with a request form and status gallery.
+3. **[Power Automate](https://github.com/pullagoramouika/power-automate-for-beginners)** — Route approvals, record decisions and test email notifications.
+
 ### [From training request to manager approval](https://github.com/pullagoramouika/pullagoramouika/blob/main/REPOSITORY_GUIDE.md#how-the-tools-work-together)
 
 An employee finds a course and needs a manager’s approval. How can both people see the latest decision without searching through an email thread?
