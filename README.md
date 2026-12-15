@@ -1,22 +1,41 @@
-# Hi, I'm Mounika Pullagora 👋
+<div align="center">
 
-**Microsoft Power Platform & SharePoint Online Developer** · [@pullagoramouika](https://github.com/pullagoramouika)
+# Mounika Pullagora
 
-I have **9.5 years of experience** in software development. I build business applications with Power Apps, automate repetitive tasks with Power Automate, and use SharePoint Online to help teams organise and share information.
+**Microsoft Power Platform & SharePoint Online Developer**
 
-[Read the repository guide and walk through a sample approval process](https://github.com/pullagoramouika/pullagoramouika/blob/main/REPOSITORY_GUIDE.md)\n\n## Professional experience
+I build apps that help people submit requests, automate approvals and see where their work stands without chasing updates by email.
 
-| Technology | Experience |
-| --- | ---: |
-| Microsoft Power Platform (Power Apps and Power Automate) | 5.5 years |
-| SharePoint Online | 4 years |
+![Power Apps collects the request, Power Automate routes it for approval, and SharePoint Online records the decision.](assets/profile-banner.svg)
+
+**9.5 years in software development** · **5.5 years in Power Platform** · **4 years in SharePoint Online**
+
+[Visitor’s guide](https://github.com/pullagoramouika/pullagoramouika/blob/main/REPOSITORY_GUIDE.md) · [Approval walkthrough](https://github.com/pullagoramouika/pullagoramouika/blob/main/REPOSITORY_GUIDE.md#how-the-tools-work-together) · [@pullagoramouika](https://github.com/pullagoramouika)
+
+</div>
+
+## Start here
+
+### [From training request to manager approval](https://github.com/pullagoramouika/pullagoramouika/blob/main/REPOSITORY_GUIDE.md#how-the-tools-work-together)
+
+An employee finds a course and needs a manager’s approval. How can both people see the latest decision without searching through an email thread?
+
+- **New to Power Platform?** [Follow the request step by step](https://github.com/pullagoramouika/pullagoramouika/blob/main/REPOSITORY_GUIDE.md#how-the-tools-work-together) to see what each tool does.
+- **Designing a similar workflow?** [Explore the SharePoint list](https://github.com/pullagoramouika/pullagoramouika/blob/main/REPOSITORY_GUIDE.md#inside-the-sharepoint-list) to see which fields change as the request moves through review.
+
+## Professional experience
+
+| Area | Experience | What I work on |
+| --- | --- | --- |
+| **Power Apps & Power Automate** | 5.5 years | Business applications, forms, approval flows and notifications |
+| **SharePoint Online** | 4 years | Shared lists, document libraries and team collaboration |
 
 ## How I approach business workflows
 
-I start with the people using the process. What information do they need to provide? Who needs to act next? How can everyone check progress without sending another email?
+I start with three questions. What does the person submitting the request need to provide? Who makes the decision? Where can both people check the outcome?
 
-For a typical approval process, I’d use these tools together.
+For the training example, I’d keep **one SharePoint item per request**. Power Apps displays that item, and Power Automate updates it after the manager responds. The employee can return to the same screen to check progress.
 
-- **Power Apps** gives employees a form to submit requests and check their status.
-- **Power Automate** routes each request to the right reviewer and sends the decision back to the employee.
-- **SharePoint Online** keeps requests, supporting documents and decisions together so the team can find them later.
+## Let’s connect
+
+[Visit my GitHub profile](https://github.com/pullagoramouika) · [Browse my repositories](https://github.com/pullagoramouika?tab=repositories)
